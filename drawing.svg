@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#23272b">
+<rect width="960" height="560" fill="#fff"/>
+<text x="30" y="40" font-size="25" font-weight="bold">The stairs, the beams and the chip</text>
+<path d="M30 300H250V268H320V236H390V204H460V172H530V140H600" fill="none" stroke="#5b646c" stroke-width="6"/>
+<path d="M120 300V130H128V300" fill="#c9b79c" stroke="#5b646c"/><text x="84" y="120">Door</text>
+<text x="30" y="332">Outside</text><text x="612" y="135">Up into</text><text x="612" y="158">the tower</text>
+<g stroke="#c22b2b" stroke-width="4" stroke-dasharray="9 6"><path d="M190 185V297"/><path d="M355 125V233"/></g>
+<g fill="#23272b"><rect x="176" y="165" width="28" height="20"/><rect x="341" y="105" width="28" height="20"/></g>
+<text x="152" y="155">Beam 1</text><text x="318" y="95">Beam 2</text>
+<g stroke="#0b6478" stroke-width="3" fill="none"><path d="M190 300V425H400"/><path d="M355 236V395H400"/><path d="M560 395H700"/><path d="M560 455H700"/></g>
+<rect x="400" y="365" width="160" height="120" rx="6" fill="#e6f1f3" stroke="#0b6478" stroke-width="3"/><text x="452" y="432" font-size="24" font-weight="bold">Chip</text>
+<text x="205" y="418" font-size="16">wire of beam 1</text><text x="237" y="388" font-size="16">wire of beam 2</text>
+<rect x="700" y="350" width="215" height="80" rx="4" fill="#fff" stroke="#23272b" stroke-width="3"/><text x="716" y="380">Display, the sign</text><text x="716" y="415" font-size="28" font-weight="bold">12</text>
+<rect x="700" y="442" width="215" height="44" rx="4" fill="#fff" stroke="#23272b" stroke-width="3"/><text x="716" y="471">Key of the guard</text>
+<text x="30" y="535">A person who goes up cuts beam 1 first, and then beam 2. A person who comes down cuts beam 2 first.</text>
+</svg>
